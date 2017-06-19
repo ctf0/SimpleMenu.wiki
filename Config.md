@@ -1,6 +1,6 @@
-* models (`app\Menu` & `app\Page`)
+* models (`ctf0\SimpleMenu\Models\Menu` & `ctf0\SimpleMenu\Models\Page`)
 * migrations (`pages`, `menus`, `menu_page`, `page_permissions`)
-* seeds (for testing)
+* seeds (examples)
 * views
     + `SimpleMenu::breadCrump.example` to display the current page breadCrumps.
     + `SimpleMenu::menu.example` for manually formating the menu list the way you want.
@@ -14,6 +14,12 @@
 
     ```php
     return [
+        /*
+         * the name of the main route '/',
+         * make sure you have a row in ur db with a `route_name = the below`
+         */
+        'mainRouteName'=> 'home',
+
         /*
          * the menu list classes to be used for "render()"
          */
@@ -34,13 +40,13 @@
         'routeListPath' => storage_path('logs/simpleMenu.php'),
 
         /*
-         * if url is empty should we use a slugged title instead ?
+         * if url is empty (ex.'/') should we use a slugged title instead ?
          */
         'useTitleForUrl' => false,
 
         /*
          * what happens when a route is available in one locale "en" but not in another "fr"
-         * add either (home = /) or (error = 404)
+         * add either 'home' or 'error'
          */
         'unFoundLocalizedRoute' => 'error',
 
