@@ -14,20 +14,39 @@
 
     ```php
     return [
-        /* the menu list classes to be used for "render()" */
+        /*
+         * the menu list classes to be used for "render()"
+         */
         'listClasses' => [
             'ul' => 'menu-list',
             'li' => 'list-item',
             'a'  => 'is-active',
         ],
 
-        /* the global variable to be used across views */
+        /*
+         * the var name to share it across views
+         */
         'viewVar' => 'menu',
 
-        /* the path where we will save the route list for multiLocal route resolving */
+        /*
+         * the path where we will save the route list for multiLocal route resolving
+         */
         'routeListPath' => storage_path('logs/simpleMenu.php'),
 
-        /* if url is empty "/" should we use a slugged title instead "home" ? */
+        /*
+         * if url is empty should we use a slugged title instead ?
+         */
         'useTitleForUrl' => false,
+
+        /*
+         * what happens when a route is available in one locale "en" but not in another "fr"
+         * add either (home = /) or (error = 404)
+         */
+        'unFoundLocalizedRoute' => 'error',
+
+        /*
+         * pages controller namespace
+         */
+        'pagesControllerNS'=> 'App\Http\Controllers',
     ];
     ```
