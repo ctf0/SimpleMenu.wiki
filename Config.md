@@ -4,9 +4,9 @@
 * views
     + `SimpleMenu::breadCrump.example` to display the current page breadCrumps.
     + `SimpleMenu::menu.example` for manually formating the menu list the way you want.
-        + internally we get all the available ***menuNames*** and it corresponding pages then we check if there is a view file equal to the menu name ex.`menu.hero` & if not we use `menu.example` instead, in the view file you will get 2 variables
+        + internally we get all the available ***menuNames*** and it corresponding pages then we check if there is a view file equal to the menu name ex.`menu.hero` & if not we use `menu.example` instead, also in the view file you will get 2 variables
 
-            + PAGES : all the menu pages
+            + PAGES    : all the menu pages
             + menuName : to make sure each menu item have its correct descendants.
 
     + `SimpleMenu::langSwitcher.example` to display the supported locales while resolving the route Params during redirection.
@@ -28,11 +28,6 @@
             'li' => 'list-item',
             'a'  => 'is-active',
         ],
-
-        /*
-         * the var name to share it across views
-         */
-        'viewVar' => 'menu',
 
         /*
          * the path where we will save the route list for multiLocal route resolving
