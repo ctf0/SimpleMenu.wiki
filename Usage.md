@@ -1,9 +1,11 @@
-- ***for language switcher.*** `SimpleMenu::getUrl($crntRouteName, $langCode)`
+- ***for language switcher.*** 
+`SimpleMenu::getUrl($crntRouteName, $langCode)`
     ```blade
     {{ SimpleMenu::getUrl(Route::currentRouteName(), 'en') }}
     ```
 
-- ***for resolving routes & params for the menu list.*** `SimpleMenu::getRoute($pageRouteName, $params = null)`
+- ***for resolving routes & params for the menu list.*** 
+`SimpleMenu::getRoute($pageRouteName, $params = null)`
     ```php
     @php
         // same as "route($page->route_name)"
@@ -17,7 +19,8 @@
     @endphp
     ```
 
-- ***for automatic menu list render.*** `SimpleMenu::render($pages, $menuClasses = null, $routeParams = null, $url = null)`
+- ***for automatic menu list render.*** 
+`SimpleMenu::render($pages, $menuClasses = null, $routeParams = null, $url = null)`
 
     ```php
     // the $menuClasses could be
