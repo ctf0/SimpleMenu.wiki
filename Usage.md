@@ -31,7 +31,7 @@
         $PAGES,
         ['ul' => 'menu-list', 'li' => 'list-item', 'a' => 'is-active'],
         [
-            'contact-us' => ['name'=>'test']
+          'contact-us' => ['name'=>'test']
         ],
         request()->url()
     ) !!}
