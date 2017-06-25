@@ -6,9 +6,7 @@
       + in each route you'll have a `$breadCrump` variable available for you, so in your **layout** view you can add
         ```php
         @if (isset($breadCrump) && count($breadCrump))
-            <div class="column">
-                @include('SimpleMenu::breadCrump', ['items' => $breadCrump])
-            </div>
+            @include('SimpleMenu::breadCrump', ['items' => $breadCrump])
         @endif
         ```
         
