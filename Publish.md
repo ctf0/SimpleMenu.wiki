@@ -3,6 +3,15 @@
 * seeds (examples)
 * views
     + `SimpleMenu::breadCrump` to display the current page breadCrumps.
+      + in each route you'll have a `$breadCrump` variable available for you & you can use it through
+        ```php
+        @if (isset($breadCrump) && count($breadCrump))
+            <div class="column">
+                @include('SimpleMenu::breadCrump', ['items' => $breadCrump])
+            </div>
+        @endif
+        ```
+        
     + `SimpleMenu::menu.example` for manually formating the menu list the way you want.
         + internally we get all the available ***menuNames*** and it corresponding pages then we check if there is a view file equal to the menu name ex.`menu.hero` & if not we use `menu.example` instead, also in the view file you will get 2 variables
 
