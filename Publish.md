@@ -10,8 +10,8 @@
         @endif
         ```
         
-    + `SimpleMenu::menu.example` for manually formatting the menu list the way you want.
-        + internally we get all the available ***menuNames*** and it corresponding pages then we check if there is a view file equal to the menu name ex.`menu.hero` & if not we use `menu.example` instead, also in the view file you will get 2 variables
+    + `SimpleMenu::menu.example` for displaying the menu list.
+        + internally we get all the available ***menuNames*** and its corresponding pages then we check if there is a view file equal to the menu name ex.`menu.hero` & if not we use `menu.example` instead, also in the view file you will get 2 variables
 
             + PAGES    : all the menu pages
             + menuName : to make sure each menu item have its correct descendants.
