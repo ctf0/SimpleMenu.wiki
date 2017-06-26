@@ -20,7 +20,7 @@
     ```
 
 - ***for automatic menu list render.*** 
-`SimpleMenu::render($pages, $menuClasses = null, $routeParams = null, $url = null)`
+`SimpleMenu::render($pages, $menuClasses = null, $routeParams = null, $url)`
 
     ```php
     // the $menuClasses could be
