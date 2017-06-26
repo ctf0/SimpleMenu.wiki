@@ -1,4 +1,3 @@
-* models (`ctf0\SimpleMenu\Models\Menu` & `ctf0\SimpleMenu\Models\Page`)
 * migrations (`pages`, `menus`, `menu_page`, `page_permissions`)
 * seeds (examples)
 * views
