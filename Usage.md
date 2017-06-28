@@ -1,7 +1,7 @@
 - ***for language switcher.*** 
-`SimpleMenu::getUrl($crntRouteName, $langCode)`
+`SimpleMenu::getUrl($langCode)`
     ```blade
-    {{ SimpleMenu::getUrl(Route::currentRouteName(), 'en') }}
+    {{ SimpleMenu::getUrl('en') }}
     ```
 
 - ***for resolving routes & params for the menu list.*** 
