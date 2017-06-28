@@ -13,6 +13,6 @@
         + internally we get all the available ***menuNames*** and its corresponding pages then we check if there is a view file equal to the menu name ex.`menu.hero` & if not we use `menu.example` instead, also in the view file you will get 2 variables
 
             + PAGES    : all the menu pages
-            + menuName : to make sure each menu item have its correct descendants.
+            + menuName : in case you want to do something depend on menuName.
 
     + `SimpleMenu::langSwitcher` to display the supported locales while resolving the route Params during redirection.
