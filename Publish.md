@@ -4,7 +4,7 @@
     + `SimpleMenu::breadCrump` to display the current page breadCrumps.
       + in each route you'll have a `$breadCrump` variable available for you, so in your **layout** view you can add
         ```php
-        @if (isset($breadCrump) && count($breadCrump))
+        @if (count($breadCrump))
             @include('SimpleMenu::breadCrump', ['items' => $breadCrump])
         @endif
         ```
