@@ -15,4 +15,4 @@
             + PAGES    : all the menu pages
             + menuName : in case you want to do something depend on menuName.
 
-    + `SimpleMenu::langSwitcher` to display the supported locales while resolving the route Params during redirection.
+    + `SimpleMenu::langSwitcher` to display the supported locales while resolving the route params during redirection.
