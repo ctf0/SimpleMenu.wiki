@@ -18,6 +18,7 @@
         ]);
     @endphp
     ```
+    * if you have any route with params within the `breadCrumb links` you will have to include them in that view aswell as above.
 
 - ***for automatic menu list render.*** 
 `SimpleMenu::render($pages, $menuClasses = null, $routeParams = null, $url)`
