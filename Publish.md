@@ -1,7 +1,7 @@
 * migrations (`pages`, `menus`, `menu_page`, `page_permissions`)
 * seeds (examples)
 * views
-    + `SimpleMenu::breadCrump` to display the current page breadCrumps.
+    + `SimpleMenu::breadCrump` to display the current page breadCrumps. "[getAncestors](https://github.com/gazsp/baum#accessing-the-ancestrydescendancy-chain)"
       + in each route you'll have a `$breadCrump` variable available for you, so in your **layout** view you can add
         ```php
         @if (isset($breadCrump) && count($breadCrump))
