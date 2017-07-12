@@ -18,7 +18,7 @@
         ]);
     @endphp
     ```
-    * if you have any route with params within the `breadCrumb links` you will have to include them in that view aswell as above.
+    * if you have any routes with params within the `breadCrumb view` you will have to include them in that view as well as above. "if you know a way to share route params across all views, plz msg me"
 
 - ***for automatic menu list render.*** 
 `SimpleMenu::render($pages, $menuClasses = null, $routeParams = null, $url)`
