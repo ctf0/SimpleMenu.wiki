@@ -11,7 +11,7 @@
 
     + `SimpleMenu::partials.nested` to render the ancestors of each menu item.
 
-    + `SimpleMenu::breadCrump` to display the current page breadCrumps. "[getAncestorsAndSelf](https://github.com/gazsp/baum#accessing-the-ancestrydescendancy-chain)"
+    + `SimpleMenu::breadCrump` to display the current page breadCrumps. "[getAncestors](https://github.com/gazsp/baum#accessing-the-ancestrydescendancy-chain)"
       + with each route you'll have a `$breadCrump` variable available for you, so in your **layout** view you can add
         ```php
         @if (isset($breadCrump) && count($breadCrump))
