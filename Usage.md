@@ -1,10 +1,10 @@
-- ***for language switcher.*** 
+- ***for language switcher.***
 `SimpleMenu::getUrl($langCode)`
     ```blade
     {{ SimpleMenu::getUrl('en') }}
     ```
 
-- ***for resolving routes & params for the menu list.*** 
+- ***for resolving routes & params for the menu list.***
 `SimpleMenu::getRoute($pageRouteName, $params = null)`
     ```php
     @php
@@ -18,9 +18,8 @@
         ]);
     @endphp
     ```
-    * if you have any routes with params within the `breadCrumb view` you will have to include them in that view as well as above. "if you know a way to share route params across all views, plz msg me"
 
-- ***for automatic menu list render.*** 
+- ***for automatic menu list render.***
 `SimpleMenu::render($pages, $menuClasses = null, $routeParams = null, $url)`
 
     ```php
@@ -37,3 +36,13 @@
         request()->url()
     ) !!}
     ```
+
+### Update 07/15/2017
+
+- ***in case*** you have a route located in more than one place ex.**(top menu, footer menu, breadcrump)** then
+
+    >**1-** add `@include('SimpleMenu::partials.r_params')` to your views.
+    >
+    >**2-** to style active linkes, use `SimpleMenu::urlRoute()` ex.`class="{{ request()->url() == SimpleMenu::urlRoute() ? 'is-active' : '' }}"`
+    >
+    >**3-** because this is a partial, you can send any params just like normal [docs](https://laravel.com/docs/5.4/blade#including-sub-views)
