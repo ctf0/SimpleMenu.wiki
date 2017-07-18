@@ -1,3 +1,5 @@
+Special Thanx to @[LaravelDaily](https://github.com/LaravelDaily/laravel-roles-permissions-manager)
+
 # Roles
 ...
 # Permissions
