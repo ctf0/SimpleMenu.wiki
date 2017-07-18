@@ -39,9 +39,9 @@
 
 ### Update 07/15/2017 [v1.2.0](https://github.com/ctf0/SimpleMenu/releases/tag/v1.2.0)
 
-- ***in case*** you have a route located in more than one place ex.**(top menu, footer menu, breadcrump)** then
+- ***in case*** you have a route located in more than one place ex.**(top menu, footer menu, breadcrumb)** then
 
-    >**1-** add `@include('SimpleMenu::partials.r_params')` to your views.
+    >**1-** add `@include('SimpleMenu::menu.partials.r_params')` to your views.
     >
     >**2-** to style active linkes, use `SimpleMenu::urlRoute()` ex.`class="{{ request()->url() == SimpleMenu::urlRoute() ? 'is-active' : '' }}"`
     >
