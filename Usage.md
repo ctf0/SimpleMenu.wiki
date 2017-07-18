@@ -37,7 +37,14 @@
     ) !!}
     ```
 
-- ***to retrieve route data from cache.*** `SimpleMenu::getRouteData('the-route-name'))`
+- ***for retrieving any page params*** like (**template, title, body, desc, breadCrumb**) use `extract(SimpleMenu::getRouteData('the-route-name'));`
+
+> or
+> - if you followed the naming convention as in [Good Practice](https://github.com/ctf0/SimpleMenu#good-practice) and you are inside the `page action method`, you can instead use `extract(SimpleMenu::getRouteData(kebab_case('theCurrentMethodName')));`
+>
+>    | method name |          format         | output = route_name |
+>    |-------------|-------------------------|---------------------|
+>    | contactUs   | kebab_case('contactUs') | contact-us          |
 
 ---
 
