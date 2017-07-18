@@ -37,6 +37,10 @@
     ) !!}
     ```
 
+- ***to retrieve route data from cache.*** `SimpleMenu::getRouteData('the-route-name'))`
+
+---
+
 ### Update 07/15/2017 [v1.2.0](https://github.com/ctf0/SimpleMenu/releases/tag/v1.2.0)
 
 - ***in case*** you have a route located in more than one place ex.**(top menu, footer menu, breadcrumb)** then
