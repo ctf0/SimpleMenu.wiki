@@ -47,6 +47,8 @@
 
     >**1-** add `@include('SimpleMenu::menu.partials.r_params')` to your views.
     >
-    >**2-** to style active linkes, use `SimpleMenu::urlRoute()` ex.`class="{{ request()->url() == SimpleMenu::urlRoute() ? 'is-active' : '' }}"`
+    >**2-** to style active linkes, use `SimpleMenu::urlRoute()`
     >
-    >**3-** because this is a partial, you can send any params just like normal [docs](https://laravel.com/docs/5.4/blade#including-sub-views)
+    > ex. `class="{{ request()->url() == SimpleMenu::urlRoute() ? 'is-active' : '' }}"`
+    >
+    >**3-** because this is a partial, it means you can send any params just like normal [docs](https://laravel.com/docs/5.4/blade#including-sub-views)
