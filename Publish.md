@@ -1,4 +1,4 @@
-* migrations (`pages`, `menus`, `menu_page`, `page_permissions`)
+* migrations (`pages`, `menus`, `menu_page`)
 * seeds (examples)
 * views
     + `SimpleMenu::menu.example` for displaying the menu list.
