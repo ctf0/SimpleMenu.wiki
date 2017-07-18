@@ -7,9 +7,9 @@
             + $PAGES    : all the menu pages
             + $menuName : in case you want to do something depend on menuName.
 
-    + `SimpleMenu::partials.r_params` to resolve route params across several views [Check](https://github.com/ctf0/SimpleMenu/wiki/Usage#update-07152017).
+    + `SimpleMenu::menu.partials.r_params` to resolve route params across several views [Check](https://github.com/ctf0/SimpleMenu/wiki/Usage#update-07152017).
 
-    + `SimpleMenu::partials.nested` to render the ancestors of each menu item.
+    + `SimpleMenu::menu.partials.nested` to render the ancestors of each menu item.
 
     + `SimpleMenu::breadCrump` to display the current page breadCrumps. "[getAncestors](https://github.com/gazsp/baum#accessing-the-ancestrydescendancy-chain)"
       + with each route you'll have a `$breadCrump` variable available for you, so in your **layout** view you can add
