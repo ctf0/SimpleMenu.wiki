@@ -4,6 +4,8 @@ Special Thanx to @[LaravelDaily](https://github.com/LaravelDaily/laravel-roles-p
 
 - for routes, check `root folder/routes/Admin.php`.
 
+- to avoid confusion, pages are showing according to the currently active locale ex.`fr` so you will get only the pages where `title.fr != null`.
+
 # Roles
 ...
 # Permissions
