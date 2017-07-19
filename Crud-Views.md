@@ -2,6 +2,8 @@ Special Thanx to @[LaravelDaily](https://github.com/LaravelDaily/laravel-roles-p
 
 - to provide as much flexibility as possible, edit `views/vendor/SimpleMenu/pages/(framework)/shared` and combine/merge it with your main layout view.
 
+- for routes, check `routes/admin.php`.
+
 # Roles
 ...
 # Permissions
