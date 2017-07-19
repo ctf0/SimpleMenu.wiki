@@ -1,4 +1,6 @@
-Special Thanx to @[LaravelDaily](https://github.com/LaravelDaily/laravel-roles-permissions-manager)
+# Notes
+
+> Special Thanx to @[LaravelDaily](https://github.com/LaravelDaily/laravel-roles-permissions-manager)
 
 - to provide as much flexibility as possible, edit `views/vendor/SimpleMenu/pages/(framework)/shared` and combine/merge it with your main layout view.
 
@@ -14,6 +16,7 @@ public function setPasswordAttribute($value)
     $this->attributes['password'] = app('hash')->needsRehash($value) ? Hash::make($value) : $value;
 }
 ```
+___
 
 # Roles
 ![](https://cl.ly/0k2I0i012h27/roles.png)
