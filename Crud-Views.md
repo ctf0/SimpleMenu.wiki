@@ -6,14 +6,7 @@ Special Thanx to @[LaravelDaily](https://github.com/LaravelDaily/laravel-roles-p
 
 - to avoid confusion, pages are showing up according to the currently active locale, for example **"fr"** so you will get only the pages where `title.fr != null`.
 
-# Roles
-...
-# Permissions
-...
-# Menu
-...
-# User
-- add to `App\User` model
+- for users, add to `App\User` model
 ```php
 // Mutator for Password
 public function setPasswordAttribute($value)
@@ -21,6 +14,14 @@ public function setPasswordAttribute($value)
     $this->attributes['password'] = app('hash')->needsRehash($value) ? Hash::make($value) : $value;
 }
 ```
-...
+
+# Roles
+![](https://cl.ly/0k2I0i012h27/roles.png)
+# Permissions
+![](https://cl.ly/3V2x1z0s3U1W/perms.png)
+# Menu
+![](https://cl.ly/1H1N2i0y1h0d/menus.png)
+# User
+![](https://cl.ly/3G1B0O0u1b0R/users.png)
 # Page
-...
+![](https://cl.ly/1p2X252D2a0B/pages.png)
