@@ -27,7 +27,7 @@
     <u>Use another Framework</u>
 
     - duplicate `views/vendor/SimpleMenu/pages/bulma` and rename it to the framework you want ex.`bootstrap`
-    - set `simpleMenu.php/framework` to the framework name ex.`bootstrap`
+    - set `framework` under `config/simpleMenu` to the framework name ex.`bootstrap`
     - start editing the new files.
 
     after you are done, maybe you can send me a PR so everyone else can benefit from it :trophy:
