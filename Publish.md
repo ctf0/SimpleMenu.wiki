@@ -1,6 +1,6 @@
 * migrations (`pages`, `menus`, `menu_page`)
 * seeds (examples)
-* views
+* views (***Navigation***)
     + `SimpleMenu::menu.example` for displaying the menu list.
         + internally we get all the available ***menuNames*** and its corresponding pages then we check if there is a view file equal to the menu name ex.`menu.hero` & if not we use `menu.example` instead, also in the view file you will get 2 variables
 
@@ -20,3 +20,14 @@
         ```
 
     + `SimpleMenu::langSwitcher` to display the supported locales while resolving the route params during redirection.
+
+* views (***Crud***)
+    + for styling we use ***bulma*** so install it aswell, or check "Use another Framework" below
+
+    <u>Use another Framework</u>
+
+    - duplicate `views/vendor/SimpleMenu/pages/bulma` and rename it to the framework you want ex.`bootstrap`
+    - set `simpleMenu.php/framework` to the framework name ex.`bootstrap`
+    - start editing the new files.
+
+    after you are done, maybe you can send me a PR so everyone else can benefit from it :trophy:
