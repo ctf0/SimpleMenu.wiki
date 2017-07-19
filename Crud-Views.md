@@ -1,6 +1,6 @@
 Special Thanx to @[LaravelDaily](https://github.com/LaravelDaily/laravel-roles-permissions-manager)
 
-- to provide as much flexibility as possible, edit the `views/vendor/SimpleMenu/pages/(framework)/shared` file and let it extend from your main layout.
+- to provide as much flexibility as possible, edit `views/vendor/SimpleMenu/pages/(framework)/shared` and combine/merge it with your main layout view.
 
 # Roles
 ...
