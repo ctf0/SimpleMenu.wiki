@@ -38,4 +38,6 @@ ___
 ![](https://cl.ly/0d3h3C3s2X2N/users.png)
 # Page
 - added support for [tinymce](https://www.tinymce.com/)
+- added support for menu assigning.
+
 ![](https://cl.ly/1p2X252D2a0B/pages.png)
