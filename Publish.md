@@ -29,7 +29,7 @@
         + `Vue.component('PageComp', require('./../vendor/SimpleMenu/js/components/pages.vue'));`
         + `Vue.component('MenuComp', require('./../vendor/SimpleMenu/js/components/menus.vue'));`
         + `@import "../vendor/SimpleMenu/sass/style";`
-    + `resources/lang/vendor/SimpleMenu` to update/add new translations.
+    + `resources/lang/vendor/SimpleMenu`.
     + for styling we use ***bulma*** so install it aswell, or
     
         > <u>Use another Framework</u>
