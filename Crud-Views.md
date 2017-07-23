@@ -31,6 +31,9 @@ ___
 # Permissions
 ![](https://cl.ly/3V2x1z0s3U1W/perms.png)
 # Menu
+- added support for page order sorting
+- added support for removing page from menu
+
 ![](https://cl.ly/1H1N2i0y1h0d/menus.png)
 # User
 ![](https://cl.ly/0d3h3C3s2X2N/users.png)
