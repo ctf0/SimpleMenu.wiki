@@ -22,6 +22,8 @@
     + `SimpleMenu::langSwitcher` to display the supported locales while resolving the route params during redirection.
 
 * views (***Crud***)
+    + `resources/assets/vendor/SimpleMenu` add both `js & style` to you build process.
+    + `resources/lang/vendor/SimpleMenu` to update/add new translations.
     + for styling we use ***bulma*** so install it aswell, or check "Use another Framework" below
 
     <u>Use another Framework</u>
@@ -31,6 +33,3 @@
     - start editing the new files.
 
     after you are done, maybe you can send me a PR so everyone else can benefit from it :trophy:
-
-    + `resources/assets/vendor/SimpleMenu` add both `js & style` to you build process.
-    + `resources/lang/vendor/SimpleMenu` to update/add new translations.
