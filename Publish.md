@@ -23,7 +23,10 @@
 
 * views (***Crud***)
     + check `routes/Admin.php` for routes.
-    + `resources/assets/vendor/SimpleMenu` add both `js & style` to you build process.
+    + `resources/assets/vendor/SimpleMenu` add `js & style` to your build process.
+        + `Vue.component('PageComp', require('./../vendor/SimpleMenu/js/components/pages.vue'));`
+        + `Vue.component('MenuComp', require('./../vendor/SimpleMenu/js/components/menus.vue'));`
+        + `@import "../vendor/SimpleMenu/sass/style";`
     + `resources/lang/vendor/SimpleMenu` to update/add new translations.
     + for styling we use ***bulma*** so install it aswell, or
     
