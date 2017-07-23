@@ -4,8 +4,6 @@
 
 - to provide as much flexibility as possible, edit `views/vendor/SimpleMenu/pages/(framework)/shared` and combine/merge it with your main layout view.
 
-- for routes, check `routes/Admin.php`.
-
 - to avoid confusion, pages are showing up according to the currently active locale, for example **"fr"** so you will get only the pages where `title.fr != null`.
 
 - for users, add to `App\User` model
