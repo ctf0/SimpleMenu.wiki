@@ -24,12 +24,12 @@
 * views (***Crud***)
     + `resources/assets/vendor/SimpleMenu` add both `js & style` to you build process.
     + `resources/lang/vendor/SimpleMenu` to update/add new translations.
-    + for styling we use ***bulma*** so install it aswell, or check "Use another Framework" below
-
-    <u>Use another Framework</u>
-
-    - duplicate `views/vendor/SimpleMenu/pages/bulma` and rename it to the framework you want ex.`bootstrap`
-    - set `framework` under `config/simpleMenu` to the framework name ex.`bootstrap`
-    - start editing the new files.
-
-    after you are done, maybe you can send me a PR so everyone else can benefit from it :trophy:
+    + for styling we use ***bulma*** so install it aswell, or
+    
+        > <u>Use another Framework</u>
+        >
+        > - duplicate `views/vendor/SimpleMenu/pages/bulma` and rename it to the framework you want ex.`bootstrap`
+        > - set `framework` under `config/simpleMenu` to the framework name ex.`bootstrap`
+        > - start editing the new files.
+        >
+        > after you are done, maybe you can send me a PR so everyone else can benefit from it :trophy:
