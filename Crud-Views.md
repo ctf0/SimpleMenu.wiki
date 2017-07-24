@@ -6,7 +6,8 @@
 
 - for users, add
 ```php
-// `App\User`
+// "App\User"
+
 // Mutator for Password
 public function setPasswordAttribute($value)
 {
