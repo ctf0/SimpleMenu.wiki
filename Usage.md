@@ -55,8 +55,8 @@
     >
     >**2-** to use with links, ex.
     >
+    > `SimpleMenu::urlRouteCheck()` same as `request()->url() == SimpleMenu::urlRoute()`
     > ```blade
-    > // SimpleMenu::urlRouteCheck() = "request()->url() == SimpleMenu::urlRoute()"
     ><a href="{{ SimpleMenu::urlRoute() }}" class="{{ SimpleMenu::urlRouteCheck() ? 'is-active' : '' }}">
     >    {{ $page->title }}
     ></a>
