@@ -55,6 +55,10 @@
     >
     >**2-** to use with links, ex.
     >
-    > `<a href="{{ SimpleMenu::urlRoute() }}" class="{{ SimpleMenu::urlRouteCheck() ? 'is-active' : '' }}">{{ $page->title }}</a>`
+    > ```blade
+    ><a href="{{ SimpleMenu::urlRoute() }}" class="{{ SimpleMenu::urlRouteCheck() ? 'is-active' : '' }}">
+    >    {{ $page->title }}
+    ></a>
+    >```
     >
     >**3-** because this is a partial, it means you can send any params just like normal [docs](https://laravel.com/docs/5.4/blade#including-sub-views)
