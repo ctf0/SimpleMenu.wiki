@@ -40,7 +40,7 @@ ___
 # Page
 - added support for [tinymce](https://www.tinymce.com/)
 - added support for menu assigning.
-- show menu names for each page in table
+- show menu names
 - show multi-locales availability
 
 ![](https://cl.ly/1p2X252D2a0B/pages.png)
