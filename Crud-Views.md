@@ -4,8 +4,6 @@
 
 - to provide as much flexibility as possible, edit `views/vendor/SimpleMenu/pages/(framework)/shared` and combine/merge it with your main layout view.
 
-- to avoid confusion, pages are showing up according to the currently active locale, for example **"fr"** so you will get only the pages where `title.fr != null`.
-
 - for users, add to `App\User` model
 ```php
 // Mutator for Password
@@ -41,5 +39,6 @@ ___
 - added support for [tinymce](https://www.tinymce.com/)
 - added support for menu assigning.
 - show menu names for each page in table
+- show multi-locales availability
 
 ![](https://cl.ly/1p2X252D2a0B/pages.png)
