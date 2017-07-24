@@ -7,7 +7,7 @@
             + $PAGES    : all the menu pages
             + $menuName : in case you want to do something depend on menuName.
 
-    + `SimpleMenu::menu.partials.r_params` to resolve route params across several views [Check](https://github.com/ctf0/SimpleMenu/wiki/Usage#update-07152017).
+    + `SimpleMenu::menu.partials.r_params` to resolve route params across several views [Check](https://github.com/ctf0/SimpleMenu/wiki/Usage#update-07152017-v120).
 
     + `SimpleMenu::menu.partials.nested` to render the ancestors of each menu item.
 
