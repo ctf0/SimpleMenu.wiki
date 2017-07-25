@@ -15,6 +15,8 @@ public function setPasswordAttribute($value)
 }
 ```
 
+- all the pages will be available in **Page & Menu** views, switching the locales will update the pages title if found or will fallback to default if not ex.**en**.
+
 # Good Practice
 Ofcourse you are free to code your app the way you want, but just in-case here are the naming convention the package use.
 
