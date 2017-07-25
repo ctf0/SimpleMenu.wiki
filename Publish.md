@@ -28,7 +28,6 @@
     + `resources/assets/vendor/SimpleMenu`
         + `Vue.component('PageComp', require('./../vendor/SimpleMenu/js/components/pages.vue'));`
         + `Vue.component('MenuComp', require('./../vendor/SimpleMenu/js/components/menus.vue'));`
-        + `Vue.component('MenuChild', require('./../vendor/SimpleMenu/js/components/_nested.vue'));`
         + `@import "../vendor/SimpleMenu/sass/style";`
     + `resources/lang/vendor/SimpleMenu`.
     + for styling we use ***bulma*** so install it aswell, or
