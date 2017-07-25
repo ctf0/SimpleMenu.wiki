@@ -34,7 +34,7 @@
     
         > <u>Use another Framework</u>
         >
-        > - duplicate `views/vendor/SimpleMenu/pages/bulma` and rename it to the framework you want ex.`bootstrap`
+        > - duplicate `views/vendor/SimpleMenu/admin/bulma` and rename it to the framework you want ex.`bootstrap`
         > - set `framework` under `config/simpleMenu` to the framework name ex.`bootstrap`
         > - start editing the new files.
         >
