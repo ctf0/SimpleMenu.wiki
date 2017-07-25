@@ -33,6 +33,8 @@ ___
 # Menu
 - added support for page order sorting
 - added support for removing page from menu
+- added support for adding new pages to the menu inside the edit view
+- show page along with its hierarchy
 
 ![](https://cl.ly/1H1N2i0y1h0d/menus.png)
 # User
