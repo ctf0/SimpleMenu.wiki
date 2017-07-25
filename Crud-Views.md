@@ -2,11 +2,11 @@
 
 > Special Thanx to @[LaravelDaily](https://github.com/LaravelDaily/laravel-roles-permissions-manager)
 
-- to provide as much flexibility as possible, edit `views/vendor/SimpleMenu/pages/(framework)/shared` and combine/merge it with your main layout view.
+- to provide as much flexibility as possible, edit `views/vendor/SimpleMenu/admin/(framework)/shared` and combine/merge it with your main layout view.
 
 - for users, add
 ```php
-// "App\User"
+// "app/User.php"
 
 // Mutator for Password
 public function setPasswordAttribute($value)
