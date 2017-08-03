@@ -30,9 +30,9 @@
         + `Vue.component('MenuComp', require('./../vendor/SimpleMenu/js/components/menus.vue'));`
         + `@import "../vendor/SimpleMenu/sass/style";`
     + `resources/lang/vendor/SimpleMenu`.
-    + for styling we use ***bulma*** so install it aswell, or
+    + for styling we use ***bulma***
     
-        > <u>Use another Framework</u>
+        > <u>Or Use another Framework</u>
         >
         > - duplicate `views/vendor/SimpleMenu/admin/bulma` and rename it to the framework you want ex.`bootstrap`
         > - set `framework` under `config/simpleMenu` to the framework name ex.`bootstrap`
