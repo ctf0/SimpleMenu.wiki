@@ -46,5 +46,6 @@ ___
 - added support for menu assigning.
 - show menu names
 - show multi-locales availability
+- show template name
 
 ![](https://cl.ly/1p2X252D2a0B/pages.png)
