@@ -15,7 +15,7 @@ public function setPasswordAttribute($value)
 }
 ```
 
-- all the pages will be available in **(Page & Menu)** views, switching the locales will update the pages title if found or will fallback to default if not ex.**"en"**.
+- all the app pages will be available in **(Page & Menu)** views, switching the locales will update the pages title if found or will fallback to default if not ex.**"en"**.
 
 # Good Practice
 Ofcourse you are free to code your app the way you want, but just in-case here are the naming convention the package use.
@@ -36,6 +36,7 @@ ___
 - added support for page order sorting
 - added support for removing page from menu
 - added support for adding new pages to the menu inside the edit view
+- dis-allow self nesting
 - show page along with its hierarchy
 
 ![](https://cl.ly/1H1N2i0y1h0d/menus.png)
