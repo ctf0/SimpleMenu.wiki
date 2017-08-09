@@ -24,7 +24,6 @@
 ---
 
 * views (***Crud***)
-    + check `routes/Admin.php` for routes.
     + `resources/assets/vendor/SimpleMenu`
         + `Vue.component('PageComp', require('./../vendor/SimpleMenu/js/components/pages.vue'));`
         + `Vue.component('MenuComp', require('./../vendor/SimpleMenu/js/components/menus.vue'));`
