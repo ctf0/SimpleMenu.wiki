@@ -1,3 +1,9 @@
+## Routes
+
+- add `SimpleMenu::menuRoutes();` to your `routes/web.php`
+
+## Views
+
 - ***for language switcher.***
 `SimpleMenu::getUrl($langCode)`
     ```blade
@@ -25,10 +31,8 @@
     <a href="" class="{{ SimpleMenu::urlRouteCheck() ? 'is-active' : '' }}"></a>
     ```
 
-    + #### Update 07/15/2017 [v1.2.0](https://github.com/ctf0/SimpleMenu/releases/tag/v1.2.0)
+    + ***in case*** you have a route located in more than one place ex.**(top menu, footer menu, breadcrumb)** or you simply need a centralized place to add the above code, then
 
-        > ***in case*** you have a route located in more than one place ex.**(top menu, footer menu, breadcrumb)** or you simply need a centralized place to add the above code, then
-        >
         >**1-** add `@include('SimpleMenu::menu.partials.r_params')` to your views.
         >
         >**2-** because this is a partial, you can send any params just like normal [docs](https://laravel.com/docs/5.4/blade#including-sub-views)
@@ -58,8 +62,8 @@
 >    |-------------|-------------------------|---------------------|
 >    | contactUs   | kebab_case('contactUs') | contact-us          |
 
----
-### MiddleWares
+## MiddleWares
+
 - the package automatically register 4 middlewares to handle all the routes but incase you want to use them anywhere else, they are
     - `localizationRedirect`
     - `localeSessionRedirect`
