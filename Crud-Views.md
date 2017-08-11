@@ -8,7 +8,8 @@
 ```php
 // "app/User.php"
 
-// Mutator for Password
+protected $with = ['roles', 'permissions'];
+
 public function setPasswordAttribute($value)
 {
     $this->attributes['password'] = app('hash')->needsRehash($value) ? Hash::make($value) : $value;
