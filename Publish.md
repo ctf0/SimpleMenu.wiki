@@ -14,9 +14,7 @@
     + `SimpleMenu::breadCrumb` to display the current page breadCrumbs. "[getAncestors](https://github.com/gazsp/baum#accessing-the-ancestrydescendancy-chain)"
       + with each route you'll have a `$breadCrumb` variable available for you, so in your **layout** view you can add
         ```php
-        @if (isset($breadCrumb) && count($breadCrumb))
-            @include('SimpleMenu::breadCrumb', ['items' => $breadCrumb])
-        @endif
+            @include('SimpleMenu::breadCrumb')
         ```
 
     + `SimpleMenu::langSwitcher` to display the supported locales while resolving the route params during redirection.
