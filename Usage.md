@@ -27,7 +27,6 @@
     <a href="{{ SimpleMenu::routeUrl() }}"></a>
 
     // to style the active link
-    // same as "request()->url() == SimpleMenu::urlRoute()"
     <a href="" class="{{ SimpleMenu::isActiveRoute() ? 'is-active' : '' }}"></a>
     ```
 
