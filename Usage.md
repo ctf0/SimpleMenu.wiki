@@ -24,11 +24,11 @@
     @endphp
 
     // to resolve url
-    <a href="{{ SimpleMenu::urlRoute() }}"></a>
+    <a href="{{ SimpleMenu::routeUrl() }}"></a>
 
     // to style the active link
     // same as "request()->url() == SimpleMenu::urlRoute()"
-    <a href="" class="{{ SimpleMenu::urlRouteCheck() ? 'is-active' : '' }}"></a>
+    <a href="" class="{{ SimpleMenu::isActiveRoute() ? 'is-active' : '' }}"></a>
     ```
 
     + ***in case*** you have a route located in more than one place ex.**(top menu, footer menu, breadcrumb)** or you simply need a centralized place to add the above code, then
