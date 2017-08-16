@@ -34,11 +34,12 @@ ___
 # Permissions
 ![](https://cl.ly/3V2x1z0s3U1W/perms.png)
 # Menu
-- added support for page order sorting
-- added support for removing page from menu
-- added support for adding new pages to the menu inside the edit view
-- dis-allow self nesting
-- show page along with its hierarchy
+- added support for page re-order
+- added support for removing page or page-nest
+- added support for adding new pages to the menu
+- dis-allow self nesting/duplication inside the same page list
+- show page along with its hierarchy when adding new one
+- show locale code next to pages that only available in specific locale.
 
 ![](https://cl.ly/1H1N2i0y1h0d/menus.png)
 # User
