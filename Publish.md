@@ -12,7 +12,7 @@
     + `SimpleMenu::menu.partials.nested` to render the ancestors of each menu item.
 
     + `SimpleMenu::breadCrumb` to display the current page breadCrumbs. "[getAncestors](https://github.com/gazsp/baum#accessing-the-ancestrydescendancy-chain)"
-      + in your **layout** view you can add, and we will automatically resolve the **breadCrumb** for you
+      + in your **layout** view simply add, and we will automatically resolve the **breadCrumb** for you
         ```php
         @include('SimpleMenu::breadCrumb')
         ```
