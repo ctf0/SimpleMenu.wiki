@@ -39,7 +39,7 @@ ___
 - added support for adding new pages to the menu
 - dis-allow self nesting/duplication inside the same page list
 - show page along with its hierarchy when adding new one
-- show locale code next to pages that only available in specific locale.
+- show locale code next to pages that is available in one locale but not the other.
 
 ![](https://cl.ly/1H1N2i0y1h0d/menus.png)
 # User
