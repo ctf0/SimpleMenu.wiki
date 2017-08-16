@@ -9,7 +9,7 @@
 
     + `SimpleMenu::menu.partials.r_params` to resolve route params across several views.
 
-    + `SimpleMenu::menu.partials.nested` to render the ancestors of each menu item.
+    + `SimpleMenu::menu.partials.nested` to render the descendants/childrens of each menu item.
 
     + `SimpleMenu::breadCrumb` to display the current page breadCrumbs. "[getAncestors](https://github.com/gazsp/baum#accessing-the-ancestrydescendancy-chain)"
       + in your **layout** view simply add
