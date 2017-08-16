@@ -30,6 +30,8 @@ Ofcourse you are free to code your app the way you want, but just in-case here a
 ___
 
 # Roles
+- edit permissions directly 
+
 ![](https://cl.ly/0k2I0i012h27/roles.png)
 # Permissions
 ![](https://cl.ly/3V2x1z0s3U1W/perms.png)
@@ -43,6 +45,8 @@ ___
 
 ![](https://cl.ly/1H1N2i0y1h0d/menus.png)
 # User
+- edit permissions/roles directly 
+
 ![](https://cl.ly/0d3h3C3s2X2N/users.png)
 # Page
 - added support for [tinymce](https://www.tinymce.com/)
@@ -50,5 +54,7 @@ ___
 - show menu names
 - show multi-locales availability
 - show template name
+- show route name
+- edit permissions/roles/menu directly 
 
 ![](https://cl.ly/1p2X252D2a0B/pages.png)
