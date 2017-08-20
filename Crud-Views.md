@@ -4,21 +4,33 @@
 
 - to provide as much flexibility as possible, edit `views/vendor/SimpleMenu/admin/(framework)/shared` and combine/merge it with your main layout view.
 
-- for users, add
+- update **User Model**
 ```php
-// "app/User.php"
+<?php
 
-use Notifiable, HasRoles;
+namespace App;
 
-protected $with = ['roles', 'permissions'];
+use Spatie\Permission\Traits\HasRoles;
 
-public function setPasswordAttribute($value)
+// ...
+
+class User extends Authenticatable
 {
-    if (is_null($value)) {
-        $value = $this->password;
-    }
+    use HasRoles;
 
-    $this->attributes['password'] = app('hash')->needsRehash($value) ? bcrypt($value) : $value;
+    protected $with = ['roles', 'permissions'];
+
+    // ...
+
+    // Mutator for Password
+    public function setPasswordAttribute($value)
+    {
+        if (is_null($value)) {
+            $value = $this->password;
+        }
+
+        $this->attributes['password'] = app('hash')->needsRehash($value) ? bcrypt($value) : $value;
+    }
 }
 ```
 
