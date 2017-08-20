@@ -8,11 +8,17 @@
 ```php
 // "app/User.php"
 
+use Notifiable, HasRoles;
+
 protected $with = ['roles', 'permissions'];
 
 public function setPasswordAttribute($value)
 {
-    $this->attributes['password'] = app('hash')->needsRehash($value) ? Hash::make($value) : $value;
+    if (is_null($value)) {
+        $value = $this->password;
+    }
+
+    $this->attributes['password'] = app('hash')->needsRehash($value) ? bcrypt($value) : $value;
 }
 ```
 
