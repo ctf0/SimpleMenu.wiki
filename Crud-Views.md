@@ -6,10 +6,6 @@
 
 - update **User Model**
 ```php
-<?php
-
-namespace App;
-
 use Spatie\Permission\Traits\HasRoles;
 
 // ...
