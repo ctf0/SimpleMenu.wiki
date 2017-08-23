@@ -12,10 +12,6 @@
     + `SimpleMenu::menu.partials.nested` to render the descendants/childrens of each menu item.
 
     + `SimpleMenu::breadCrumb` to display the current page breadCrumbs. "[getAncestors](https://github.com/gazsp/baum#accessing-the-ancestrydescendancy-chain)"
-      + in your **layout** view simply add
-        ```php
-        @include('SimpleMenu::breadCrumb')
-        ```
 
     + `SimpleMenu::langSwitcher` to display the supported locales while resolving the route params during redirection.
 
