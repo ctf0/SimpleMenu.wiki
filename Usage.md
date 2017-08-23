@@ -77,7 +77,7 @@
     + `sm-users.cleared`
     + `sm-perms.cleared`
 
-    and you can listen to all through
+    or in one go through
     ```php
     Event::listen('sm-*', function () {
         // do something
