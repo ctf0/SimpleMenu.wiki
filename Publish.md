@@ -26,8 +26,8 @@
 
 - ***[Crud](https://github.com/ctf0/SimpleMenu/wiki/Crud-Views)***
     + `resources/assets/vendor/SimpleMenu`
-        + `require('./../vendor/SimpleMenu/js/comps')`
-        + `@import "../vendor/SimpleMenu/sass/style";`
+        + in your main app js file, `require('./path/to/vendor/SimpleMenu/js/comps')`
+        + in your main app scss file, `@import "path/to/vendor/SimpleMenu/sass/style";`
     + `resources/lang/vendor/SimpleMenu`.
     + for styling we use ***bulma***
     
