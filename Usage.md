@@ -2,6 +2,10 @@
 
 - add `SimpleMenu::menuRoutes();` to your `routes/web.php`
 
+## Env
+
+- add `MIX_SM_FRAMEWORK=bulma` to your project `.env` file
+
 ## Views
 
 - ***for language switcher.***
