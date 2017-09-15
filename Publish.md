@@ -1,6 +1,15 @@
-* migrations (`pages`, `menus`, `menu_page`)
-* seeds (examples)
-* views (***Navigation***)
+## Migrations
+
+- pages
+- menus
+- menu_page
+
+## Seeds
+
+- examples
+
+## Views
+- **Navigation**
     + `SimpleMenu::menu.example` for displaying the menu list.
         + internally we get all the available ***menuNames*** and its corresponding pages then we check if there is a view file equal to the menu name ex.`menu.hero` & if not we use `menu.example` instead, also in the view file you will get 2 variables
 
@@ -15,9 +24,7 @@
 
     + `SimpleMenu::langSwitcher` to display the supported locales while resolving the route params during redirection.
 
----
-
-* views (***Crud***)
+- ***[Crud](https://github.com/ctf0/SimpleMenu/wiki/Crud-Views)***
     + `resources/assets/vendor/SimpleMenu`
         + `require('./../vendor/SimpleMenu/js/comps')`
         + `@import "../vendor/SimpleMenu/sass/style";`
