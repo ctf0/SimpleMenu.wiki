@@ -41,15 +41,17 @@ Ofcourse you are free to code your app the way you want, but just in-case here a
 | route_name  | str_slug(Some Title)                 | some-title |
 | action      | SomeController\camelCase(Some Title) | someTitle  |
 
-___
+# Views
 
-# Roles
+### Roles
 - edit permissions directly 
 
 ![](https://cl.ly/0k2I0i012h27/roles.png)
-# Permissions
+
+### Permissions
 ![](https://cl.ly/3V2x1z0s3U1W/perms.png)
-# Menu
+
+### Menu
 - added support for page re-order
 - added support for removing page or page-nest
 - added support for adding new pages to the menu
@@ -58,11 +60,13 @@ ___
 - show locale code next to pages that is available in one locale but not the other.
 
 ![](https://cl.ly/1H1N2i0y1h0d/menus.png)
-# User
+
+### User
 - edit permissions/roles directly 
 
 ![](https://cl.ly/0d3h3C3s2X2N/users.png)
-# Page
+
+### Page
 - added support for [tinymce](https://www.tinymce.com/)
 - added support for menu assigning.
 - show menu names
