@@ -52,10 +52,6 @@ Ofcourse you are free to code your app the way you want, but just in-case here a
 ![perms](https://user-images.githubusercontent.com/7388088/30623990-3bf2ad64-9dbb-11e7-974c-a2f9a5bfef93.png)
 
 ### Menu
-- added support for page re-order
-- added support for removing page or page-nest
-- added support for adding new pages to the menu
-- dis-allow self nesting/duplication inside the same page list
 - show page along with its hierarchy when adding new one
 - show locale code next to pages that is available in one locale but not the other.
 
@@ -68,11 +64,6 @@ Ofcourse you are free to code your app the way you want, but just in-case here a
 
 ### Page
 - added support for [tinymce](https://www.tinymce.com/)
-- added support for menu assigning.
-- show menu names
-- show multi-locales availability
-- show template name
-- show route name
 - edit permissions/roles/menu directly 
 
 ![pages](https://user-images.githubusercontent.com/7388088/30623989-3beed734-9dbb-11e7-85d1-e863606cf095.png)
