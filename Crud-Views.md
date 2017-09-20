@@ -46,10 +46,10 @@ Ofcourse you are free to code your app the way you want, but just in-case here a
 ### Roles
 - edit permissions directly 
 
-![](https://cl.ly/0k2I0i012h27/roles.png)
+![roles](https://user-images.githubusercontent.com/7388088/30623991-3bf6a4be-9dbb-11e7-8859-f90805998769.png)
 
 ### Permissions
-![](https://cl.ly/3V2x1z0s3U1W/perms.png)
+![perms](https://user-images.githubusercontent.com/7388088/30623990-3bf2ad64-9dbb-11e7-974c-a2f9a5bfef93.png)
 
 ### Menu
 - added support for page re-order
@@ -59,12 +59,12 @@ Ofcourse you are free to code your app the way you want, but just in-case here a
 - show page along with its hierarchy when adding new one
 - show locale code next to pages that is available in one locale but not the other.
 
-![](https://cl.ly/1H1N2i0y1h0d/menus.png)
+![menus](https://user-images.githubusercontent.com/7388088/30623988-3bb2b812-9dbb-11e7-957f-dcc00ae8d058.png)
 
 ### User
 - edit permissions/roles directly 
 
-![](https://cl.ly/0d3h3C3s2X2N/users.png)
+![users](https://user-images.githubusercontent.com/7388088/30623992-3bf74a5e-9dbb-11e7-8cd2-266167205111.png)
 
 ### Page
 - added support for [tinymce](https://www.tinymce.com/)
@@ -75,4 +75,4 @@ Ofcourse you are free to code your app the way you want, but just in-case here a
 - show route name
 - edit permissions/roles/menu directly 
 
-![](https://cl.ly/1p2X252D2a0B/pages.png)
+![pages](https://user-images.githubusercontent.com/7388088/30623989-3beed734-9dbb-11e7-85d1-e863606cf095.png)
