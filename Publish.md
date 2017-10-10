@@ -11,7 +11,7 @@
 ## Views
 - **Navigation**
     + `SimpleMenu::menu.example` for displaying the menu list.
-        + internally we get all the available ***menuNames*** and its corresponding pages then we check if there is a view file equal to the menu name ex.`menu.hero` & if not we use `menu.example` instead, also in the view file you will get 2 variables
+        + internally we get all the available ***menuNames*** and its corresponding pages then we check if there is a view file equal to the menu name ex.`vendor\SimpleMenu\menu\hero` & if not we use `vendor\SimpleMenu\menu\example` instead, also in the view file you will get 2 variables
 
             + $PAGES    : all the menu pages
             + $menuName : in case you want to do something depend on menuName.
