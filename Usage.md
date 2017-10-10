@@ -31,7 +31,10 @@
     <a href="{{ SimpleMenu::routeUrl() }}">{{ $page->title }}</a>
 
     // to style the active link
-    <a href="" class="{{ SimpleMenu::isActiveRoute() ? 'is-active' : '' }}">{{ $page->title }}</a>
+    <a href="{{ SimpleMenu::routeUrl() }}" 
+       class="{{ SimpleMenu::isActiveRoute() ? 'is-active' : '' }}">
+       {{ $page->title }}
+    </a>
     ```
 
     + ***in case*** you have a route located in more than one place ex.**(top menu, footer menu, breadcrumb)** or you simply need a centralized place to add the above code, then
