@@ -41,6 +41,7 @@
         >**2-** because this is a partial, you can send any params just like normal [docs](https://laravel.com/docs/5.4/blade#including-sub-views)
 
 - ***for automatic menu list render.*** `SimpleMenu::render($pages, $menuClasses = null, $routeParams = null)`
+    + [here](https://github.com/ctf0/SimpleMenu/wiki/Publish#views) is where `$PAGES` come from 
 
     ```php
     // the $menuClasses could be
