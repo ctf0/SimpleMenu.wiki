@@ -60,7 +60,7 @@
     ) !!}
     ```
 
-- ***for retrieving page params*** like (**template, title, body, desc**) use `extract(SimpleMenu::getRouteData('the-route-name'));`
+- ***for retrieving page params*** like (**template, title, body, desc, meta**) use `extract(SimpleMenu::getRouteData('the-route-name'));`
 
 > or
 > - if you followed the naming convention as in [Good Practice](https://github.com/ctf0/SimpleMenu/wiki/Crud-Views#good-practice) and you are inside the `page action method`, you can instead use `extract(SimpleMenu::getRouteData(kebab_case('theCurrentMethodName')));`
