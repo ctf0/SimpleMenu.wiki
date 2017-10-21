@@ -9,7 +9,7 @@
 - examples
 
 ## Views
-- **Navigation**
+- **Menu**
     + `SimpleMenu::menu.example` for displaying the menu list.
         + internally we get all the available ***menuNames*** and its corresponding pages then we check if there is a view file equal to the menu name ex.`vendor\SimpleMenu\menu\hero` & if not we use `vendor\SimpleMenu\menu\example` instead, also in the view file you will get 2 variables
 
@@ -20,6 +20,7 @@
 
     + `SimpleMenu::menu.partials.nested` to render the descendants/childrens of each menu item.
 
+- **Navigation**
     + `SimpleMenu::breadCrumb` to display the current page breadCrumbs. "[getAncestors](https://github.com/gazsp/baum#accessing-the-ancestrydescendancy-chain)"
 
     + `SimpleMenu::langSwitcher` to display the supported locales while resolving the route params during redirection.
