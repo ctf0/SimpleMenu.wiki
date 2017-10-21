@@ -54,6 +54,7 @@ Ofcourse you are free to code your app the way you want, but just in-case here a
 ### Menu
 - show page along with its hierarchy when adding new one
 - show locale code next to pages that is available in one locale but not the other.
+- depend on the item you drag, its color will change to indicate that the list has changed.
 
 [![](https://user-images.githubusercontent.com/7388088/30623988-3bb2b812-9dbb-11e7-957f-dcc00ae8d058.png)](https://user-images.githubusercontent.com/7388088/30623988-3bb2b812-9dbb-11e7-957f-dcc00ae8d058.png)
 
