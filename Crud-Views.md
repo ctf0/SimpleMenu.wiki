@@ -6,27 +6,13 @@
 
 - update **User Model**
 ```php
-use Spatie\Permission\Traits\HasRoles;
+use ctf0\SimpleMenu\Controllers\Admin\Traits\Users;
 
 // ...
 
 class User extends Authenticatable
 {
-    use HasRoles;
-
-    protected $with = ['roles', 'permissions'];
-
-    // ...
-
-    // Mutator for Password
-    public function setPasswordAttribute($value)
-    {
-        if (is_null($value)) {
-            $value = $this->password;
-        }
-
-        $this->attributes['password'] = app('hash')->needsRehash($value) ? bcrypt($value) : $value;
-    }
+    use Notifiable, Users;
 }
 ```
 
