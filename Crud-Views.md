@@ -6,13 +6,13 @@
 
 - update **User Model**
 ```php
-use ctf0\SimpleMenu\Controllers\Admin\Traits\Users;
+use ctf0\SimpleMenu\Controllers\Admin\Traits\SMUsers;
 
 // ...
 
 class User extends Authenticatable
 {
-    use Notifiable, Users;
+    use Notifiable, SMUsers;
 }
 ```
 
