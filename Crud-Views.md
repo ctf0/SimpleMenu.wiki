@@ -16,6 +16,8 @@ class User extends Authenticatable
 }
 ```
 
+- for `users/roles/permissions` the delete button is disabled because removing any will lock the current user out, however you can change that easily under the index view of each one.
+
 - all the app pages will be available in **(Page & Menu)** views, switching the locales will update the pages title if found or will fallback to whatever available.
 
 # Good Practice
@@ -31,7 +33,6 @@ Ofcourse you are free to code your app the way you want, but just in-case here a
 
 ### Roles
 - edit permissions directly 
-
 [![](https://user-images.githubusercontent.com/7388088/30623991-3bf6a4be-9dbb-11e7-8859-f90805998769.png)](https://user-images.githubusercontent.com/7388088/30623991-3bf6a4be-9dbb-11e7-8859-f90805998769.png)
 
 ### Permissions
