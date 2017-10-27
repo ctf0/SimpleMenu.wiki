@@ -4,7 +4,7 @@
 
 - to provide as much flexibility as possible, edit `views/vendor/SimpleMenu/admin/(framework)/shared` and combine/merge it with your main layout view.
 
-- update **User Model**
+- add `SMUsers` trait to your **User Model**
 ```php
 use ctf0\SimpleMenu\Controllers\Admin\Traits\SMUsers;
 
