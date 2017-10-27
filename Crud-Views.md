@@ -4,18 +4,6 @@
 
 - to provide as much flexibility as possible, edit `views/vendor/SimpleMenu/admin/(framework)/shared` and combine/merge it with your main layout view.
 
-- add `SMUsers` trait to your **User Model**
-```php
-use ctf0\SimpleMenu\Controllers\Admin\Traits\SMUsers;
-
-// ...
-
-class User extends Authenticatable
-{
-    use Notifiable, SMUsers;
-}
-```
-
 - for `users/roles/permissions` the delete button is disabled because removing any will lock the current user out, however you can change that easily under the index view of each one.
 
 - all the app pages will be available in **(Page & Menu)** views, switching the locales will update the pages title if found or will fallback to whatever available.
