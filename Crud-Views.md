@@ -24,10 +24,16 @@ class User extends Authenticatable
 atm we don't do any operations to the uploaded file & this is intentionally so you are free to decide how you want to save the image, so to achieve that plz follow this points
  + create new controller ex.`ExampleController`
  + go to `config/simpleMenu.php` and change the `controllers` (***pages, users***) controller to the newly created
+    ```php
+    'controllers'=> [
+        // add namespace after `App\Http\Controllers\`
+        'pages' => 'ExampleController',
+    ]
+    ```
  + make `ExampleController` extends the original ex.`class ExampleController extends PagesController`
  + add a new method `getImage()` and add any operation logic you want to do on the image in here ex
     ```php
-    use \ctf0\SimpleMenu\Controllers\Admin\PagesController;
+    use ctf0\SimpleMenu\Controllers\Admin\PagesController;
     
     class ExampleController extends PagesController 
     {
