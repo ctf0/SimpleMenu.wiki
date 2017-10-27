@@ -52,9 +52,9 @@ Ofcourse you are free to code your app the way you want, but just in-case here a
 
 ### Page
 - added support for [tinymce](https://www.tinymce.com/)
-- added support for meta_keywords
 - edit permissions/roles/menu directly 
-- add support for adding a cover
+- added support for meta_keywords
+- added support for adding a cover
 
 [![](https://user-images.githubusercontent.com/7388088/30623989-3beed734-9dbb-11e7-85d1-e863606cf095.png)](https://user-images.githubusercontent.com/7388088/30623989-3beed734-9dbb-11e7-85d1-e863606cf095.png)
 
