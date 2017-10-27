@@ -18,7 +18,7 @@ atm we don't do any operations to the uploaded file & this is intentionally so y
         'pages' => 'ExampleController',
     ]
     ```
- + make `ExampleController` extends the original ex.`class ExampleController extends PagesController`
+ + make `ExampleController` extends the original.
  + add a new method `getImage()` and add any operation logic you want to do on the image in here ex
     ```php
     use ctf0\SimpleMenu\Controllers\Admin\PagesController;
