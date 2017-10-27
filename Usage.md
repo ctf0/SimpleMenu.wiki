@@ -5,8 +5,10 @@
     ```blade
     {{ SimpleMenu::getUrl('en') }}
     ```
+<br>
 
-- ***for resolving routes & params for the menu list.*** `SimpleMenu::getRoute($pageRouteName, $params = null)`
+- ***for resolving routes & params for the menu list.*** <br>
+`SimpleMenu::getRoute($pageRouteName, $params = null)`
     ```blade
     @php
         // same as "route($page->route_name)"
@@ -34,8 +36,10 @@
         >**1-** add `@include('SimpleMenu::menu.partials.r_params')` to your views.
         >
         >**2-** because this is a partial, you can send any params just like normal [docs](https://laravel.com/docs/5.4/blade#including-sub-views)
+<br>
 
-- ***for automatic menu list render.*** `SimpleMenu::render($pages, $menuClasses = null, $routeParams = null)`
+- ***for automatic menu list render.*** <br>
+`SimpleMenu::render($pages, $menuClasses = null, $routeParams = null)`
     + [here](https://github.com/ctf0/SimpleMenu/wiki/Publish#views) is where `$PAGES` come from 
 
     ```php
@@ -51,15 +55,19 @@
         ]
     ) !!}
     ```
+<br>
 
-- ***for retrieving page params*** like (**template, title, body, desc, meta, cover, breadCrumb**) use `extract(SimpleMenu::getRouteData('the-route-name'));`
+- ***for retrieving page params*** <br>
+like (**template, title, body, desc, meta, cover, breadCrumb**) <br>
+use `extract(SimpleMenu::getRouteData('the-route-name'));`
 
 > or
-> - if you followed the naming convention as in [Good Practice](https://github.com/ctf0/SimpleMenu/wiki/Crud-Views#good-practice) and you are inside the `page action method`, you can instead use `extract(SimpleMenu::getRouteData(kebab_case('theCurrentMethodName')));`
+> - if you followed the naming convention as in [Good Practice](https://github.com/ctf0/SimpleMenu/wiki/Crud-Views#good-practice) and you are inside a page method, you can instead use `extract(SimpleMenu::getRouteData(kebab_case('theCurrentMethodName')));`
 >
 >    | method name |          format         | output = route_name |
 >    |-------------|-------------------------|---------------------|
 >    | contactUs   | kebab_case('contactUs') | contact-us          |
+<br>
 
 ## MiddleWares
 
