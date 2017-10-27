@@ -9,7 +9,7 @@
 - all the app pages will be available in **(Page & Menu)** views, switching the locales will update the pages title if found or will fallback to whatever available.
 
 ## User Avatar & Page Cover
-atm we don't do any operations to the uploaded file & this is intentionally so you are free to decide how you want to save the image, so to achieve that plz follow this points
+atm we don't do any operations to the uploaded file & this is intentionally so you are free to decide how you want to save the image, so if you need to do any extra work on the input ? plz follow this points
  + create new controller ex.`ExampleController`
  + go to `config/simpleMenu.php` and change the `controllers` (***pages, users***) controller to the newly created
     ```php
