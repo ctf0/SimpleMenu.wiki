@@ -10,7 +10,7 @@
 
 atm we don't do any operations to the uploaded file & this is intentionally so you are free to decide how you want to save the image, so if you need to do any extra work on the input ? plz follow this points
  + create new controller ex.`php artisan make:controller ExampleController`
- + go to `config/simpleMenu.php` and change the `controllers` (***pages, users***) controller to the newly created
+ + go to `config/simpleMenu.php` and change the `controllers` controller to the newly created
     ```php
     'controllers'=> [
         // add namespace after `App\Http\Controllers\`
@@ -45,8 +45,7 @@ Ofcourse you are free to code your app the way you want, but just in-case here a
 | route_name  | str_slug(Some Title)                 | some-title |
 | action      | SomeController\camelCase(Some Title) | someTitle  |
 
----
-
+<br>
 
 # Views
 
