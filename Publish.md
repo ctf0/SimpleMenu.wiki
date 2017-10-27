@@ -1,5 +1,6 @@
 ## Migrations
 
+- users
 - pages
 - menus
 - menu_page
@@ -28,7 +29,6 @@
 - ***[Crud](https://github.com/ctf0/SimpleMenu/wiki/Crud-Views)***
     + `resources/assets/vendor/SimpleMenu`
         + in your main app js file, `require('./path/to/vendor/SimpleMenu/js/manager')`
-    + `resources/lang/vendor/SimpleMenu`.
     + for styling we use ***bulma***
     
         > <u>Or Use another Framework</u>
