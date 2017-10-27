@@ -1,7 +1,5 @@
 # Notes
 
-> Special Thanx to @[LaravelDaily](https://github.com/LaravelDaily/laravel-roles-permissions-manager)
-
 - to provide as much flexibility as possible, edit `views/vendor/SimpleMenu/admin/(framework)/shared` and combine/merge it with your main layout view.
 
 - for `users/roles/permissions` the delete button is disabled because removing any will lock the current user out, however you can change that easily under the index view of each one.
@@ -9,6 +7,7 @@
 - all the app pages will be available in **(Page & Menu)** views, switching the locales will update the pages title if found or will fallback to whatever available.
 
 ## User Avatar & Page Cover
+
 atm we don't do any operations to the uploaded file & this is intentionally so you are free to decide how you want to save the image, so if you need to do any extra work on the input ? plz follow this points
  + create new controller ex.`php artisan make:controller ExampleController`
  + go to `config/simpleMenu.php` and change the `controllers` (***pages, users***) controller to the newly created
@@ -28,7 +27,7 @@ atm we don't do any operations to the uploaded file & this is intentionally so y
         protected function getImage($img)
         {
             // https://davidwalsh.name/data-uri-php
-            $imageData = base64_encode(file_get_contents($img));
+            $imageData = base64_encode(file_get_contents($img->getPath()));
             $src       = 'data: ' . $img->getMimeType() . ';base64,' . $imageData;
 
             return $src;
@@ -37,6 +36,7 @@ atm we don't do any operations to the uploaded file & this is intentionally so y
     ```
 
 ## Good Practice
+
 Ofcourse you are free to code your app the way you want, but just in-case here are the naming convention the package use.
 
 | column name |                format                |   output   |
