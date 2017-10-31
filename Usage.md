@@ -58,7 +58,7 @@
 <br>
 
 - ***for retrieving page params*** <br>
-like (**template, title, body, desc, meta, cover, breadCrumb**) <br>
+like (**template, title, body, desc, meta, cover, breadCrumb, roles, perms**) <br>
 use `extract(SimpleMenu::getRouteData('the-route-name'));`
 
 > or
