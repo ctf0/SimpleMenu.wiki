@@ -54,6 +54,7 @@ Ofcourse you are free to code your app the way you want, but just in-case here a
 - edit permissions/roles/menu directly 
 - added support for meta_keywords
 - added support for adding a cover
+- show page full url in index
 
 [![](https://user-images.githubusercontent.com/7388088/30623989-3beed734-9dbb-11e7-85d1-e863606cf095.png)](https://user-images.githubusercontent.com/7388088/30623989-3beed734-9dbb-11e7-85d1-e863606cf095.png)
 
