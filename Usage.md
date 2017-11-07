@@ -31,7 +31,7 @@
     </a>
     ```
 
-    + ***in case*** you have a route located in more than one place ex.**(top menu, footer menu, breadcrumb)** or you simply need a centralized place to add the above code, then
+    + ***in case*** you have a route located in more than one place ex.**(top menu, footer menu, breadcrumb)**<br> or you simply need a centralized place to add the above code, then
 
         >**1-** add `@include('SimpleMenu::menu.partials.r_params')` to your views.
         >
@@ -58,7 +58,7 @@
 <br>
 
 - ***for retrieving page params*** <br>
-like (**template, title, body, desc, meta, cover, breadCrumb, roles, perms**) <br>
+like (**template, title, body, desc, meta, cover, breadCrumb, roles, permissions**) <br>
 use `extract(SimpleMenu::getRouteData('the-route-name'));`
 
 > or
