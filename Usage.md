@@ -31,7 +31,9 @@
     </a>
     ```
 
-    + ***in case*** you have a route located in more than one place ex.**(top menu, footer menu, breadcrumb)**<br> or you simply need a centralized place to add the above code, then
+    + ***in case*** you have a route located in more than one place <br>
+ex.**(top menu, footer menu, breadcrumb)** <br>
+or you simply need a centralized place to add the above code, then
 
         >**1-** add `@include('SimpleMenu::menu.partials.r_params')` to your views.
         >
