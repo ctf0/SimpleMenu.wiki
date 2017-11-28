@@ -1,5 +1,7 @@
 # Notes
 
+- we only need jquery for (select2 & tinymce) so if you know a way to optimize the usage of it, plz open a ticket or send me a PR 👍 .
+
 - to provide as much flexibility as possible, edit `views/vendor/SimpleMenu/admin/(framework)/shared` and combine/merge it with your main layout view.
 
 - for `users/roles/permissions` the delete button is disabled because removing any will lock the current user out, however you can change that easily under the index view of each one.
