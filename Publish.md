@@ -27,8 +27,6 @@
     + `SimpleMenu::langSwitcher` to display the supported locales while resolving the route params during redirection.
 
 - ***[Crud](https://github.com/ctf0/SimpleMenu/wiki/Crud-Views)***
-    + `resources/assets/vendor/SimpleMenu`
-        + in your main app js file, `require('./path/to/vendor/SimpleMenu/js/manager')`
     + for styling we use ***bulma***
     
         > <u>Or Use another Framework</u>
