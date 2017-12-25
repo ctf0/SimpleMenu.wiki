@@ -57,6 +57,7 @@ Ofcourse you are free to code your app the way you want, but just in-case here a
 - added support for meta_keywords
 - added support for adding a cover
 - show page full url in index
+- add support for column sorting
 
 [![](https://user-images.githubusercontent.com/7388088/30623989-3beed734-9dbb-11e7-85d1-e863606cf095.png)](https://user-images.githubusercontent.com/7388088/30623989-3beed734-9dbb-11e7-85d1-e863606cf095.png)
 
@@ -70,12 +71,17 @@ Ofcourse you are free to code your app the way you want, but just in-case here a
 ### User
 - edit permissions/roles directly 
 - add support for adding an avatar
+- add support for column sorting
 
 [![](https://user-images.githubusercontent.com/7388088/30623992-3bf74a5e-9dbb-11e7-8cd2-266167205111.png)](https://user-images.githubusercontent.com/7388088/30623992-3bf74a5e-9dbb-11e7-8cd2-266167205111.png)
 
 ### Roles
 - edit permissions directly 
+- add support for column sorting
+
 [![](https://user-images.githubusercontent.com/7388088/30623991-3bf6a4be-9dbb-11e7-8859-f90805998769.png)](https://user-images.githubusercontent.com/7388088/30623991-3bf6a4be-9dbb-11e7-8859-f90805998769.png)
 
 ### Permissions
+- add support for column sorting
+
 [![](https://user-images.githubusercontent.com/7388088/30623990-3bf2ad64-9dbb-11e7-974c-a2f9a5bfef93.png)](https://user-images.githubusercontent.com/7388088/30623990-3bf2ad64-9dbb-11e7-974c-a2f9a5bfef93.png)
