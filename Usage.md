@@ -63,7 +63,6 @@ or you simply need a centralized place to add the above code, then
 like (**template, title, body, desc, meta, cover, breadCrumb, roles, permissions**) <br>
 use `extract(SimpleMenu::getRouteData('the-route-name'));`
 
-> or
 > - if you followed the naming convention as in [Good Practice](https://github.com/ctf0/SimpleMenu/wiki/Crud-Views#good-practice) and you are inside a page method, you can instead use `extract(SimpleMenu::getRouteData(kebab_case('theCurrentMethodName')));`
 >
 >    | method name |          format         | output = route_name |
