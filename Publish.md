@@ -35,5 +35,3 @@
         > - duplicate `resources/assets/vendor/SimpleMenu/js/bulma` and rename it to the framework you want ex.`bootstrap`
         > - set `MIX_SM_FRAMEWORK` to the framework name ex.`MIX_SM_FRAMEWORK=bootstrap`
         > - start editing the new files.
-        > - run `npm run watch` to compile your `js/css` files.
-        >    + if you are having issues [Check](https://ctf0.wordpress.com/2017/09/12/laravel-mix-es6/)
