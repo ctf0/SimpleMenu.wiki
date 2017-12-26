@@ -4,9 +4,9 @@
 
 - to provide as much flexibility as possible, edit `views/vendor/SimpleMenu/admin/(framework)/shared` and combine/merge it with your main layout view.
 
-- for `users/roles/permissions` the delete button is disabled because removing any will lock the current user out, however you can change that easily under the index view of each one.
+- for `users/roles/permissions` the delete button is "disabled" because removing any will lock the current user out, however you can change that easily under the index view of each one.
 
-- all the app pages will be available in **(Page & Menu)** views, switching the locales will update the pages title if found or will fallback to whatever available.
+- all the app pages will be available in both **(Page & Menu)** views, switching the locales will update the pages title if found or will fallback to whatever available.
 
 ## User Avatar & Page Cover
 
@@ -45,7 +45,7 @@ Ofcourse you are free to code your app the way you want, but just in-case here a
 |-------------|--------------------------------------|------------|
 | title       | title_case(some title)               | Some Title |
 | route_name  | str_slug(Some Title)                 | some-title |
-| action      | SomeController\camelCase(Some Title) | someTitle  |
+| action      | SomeController@camelCase(Some Title) | someTitle  |
 
 <br>
 
