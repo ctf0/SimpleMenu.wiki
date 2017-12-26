@@ -35,7 +35,7 @@
 ex.**(top menu, footer menu, breadcrumb)** <br>
 or you simply need a centralized place to add the above code, then
 
-        >**1-** add `@include('SimpleMenu::menu.partials.r_params')` to your views.
+        >**1-** add `@include('SimpleMenu::menu.partials.r_params')` to your views. [example](https://github.com/ctf0/SimpleMenu/blob/master/src/resources/views/menu/example.blade.php)
         >
         >**2-** because this is a partial, you can send any params just like normal [docs](https://laravel.com/docs/5.4/blade#including-sub-views)
 <br>
