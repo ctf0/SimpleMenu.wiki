@@ -8,7 +8,7 @@
 
 ## User Avatar & Page Cover
 
-atm we don't do any operations to the uploaded file & this is intentionally so you are free to decide how you want to save the image, so if you need to do any extra work on the input ? plz follow this points
+atm we don't do any operations to the uploaded file & this is intentionally so you are free to decide how you want to save the image, so if you need to do any extra work on the input plz follow this points
  + create new controller ex.`php artisan make:controller ExampleController`
  + go to `config/simpleMenu.php` and change the `controllers` controller to the newly created
     ```php
@@ -50,13 +50,13 @@ Ofcourse you are free to code your app the way you want, but just in-case here a
 # Views
 
 ### Page
-- added support for [tinymce](https://www.tinymce.com/)
 - edit permissions/roles/menu directly 
-- added support for meta_keywords
-- added support for adding a cover
 - show page full url in index
 - add support to multi items delete
 - add support for column sorting
+- added support for [tinymce](https://www.tinymce.com/)
+- added support for meta_keywords
+- added support for adding a cover
 
 [![](https://user-images.githubusercontent.com/7388088/30623989-3beed734-9dbb-11e7-85d1-e863606cf095.png)](https://user-images.githubusercontent.com/7388088/30623989-3beed734-9dbb-11e7-85d1-e863606cf095.png)
 
@@ -69,10 +69,10 @@ Ofcourse you are free to code your app the way you want, but just in-case here a
 [![](https://user-images.githubusercontent.com/7388088/30623988-3bb2b812-9dbb-11e7-957f-dcc00ae8d058.png)](https://user-images.githubusercontent.com/7388088/30623988-3bb2b812-9dbb-11e7-957f-dcc00ae8d058.png)
 
 ### User
-- edit permissions/roles directly 
-- add support for adding an avatar
+- edit permissions/roles directly
 - add support for column sorting
 - add support to multi items delete
+- add support for adding an avatar
 
 [![](https://user-images.githubusercontent.com/7388088/30623992-3bf74a5e-9dbb-11e7-8cd2-266167205111.png)](https://user-images.githubusercontent.com/7388088/30623992-3bf74a5e-9dbb-11e7-8cd2-266167205111.png)
 
