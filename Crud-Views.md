@@ -4,7 +4,7 @@
 
 - for `users/roles/permissions` the delete button is "disabled" because removing any will lock the current user out, however you can change that easily under the index view of each one.
 
-- all the app pages will be available in both **(Page & Menu)** views, switching the locales will update the pages title if found or will fallback to whatever available.
+- all the pages will be available in both **(Page & Menu)** views, switching the locales will update the pages title if found or will fallback to whatever available.
 
 ## User Avatar & Page Cover
 
@@ -18,7 +18,7 @@ atm we don't do any operations to the uploaded file & this is intentionally so y
     ]
     ```
  + make `ExampleController` extends the original.
- + add a new method `getImage()` and add any operation logic you want to do on the image in here ex
+ + add a new method `getImage()` and add any operation logic you want to do on the image in here, ex
     ```php
     use ctf0\SimpleMenu\Controllers\Admin\PagesController;
     
