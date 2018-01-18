@@ -92,3 +92,11 @@ use `extract(SimpleMenu::getRouteData('the-route-name'));`
         // do something
     });
     ```
+
+## Models
+
+all the models the package use are cached, which you can access through
+
+- pages: `app('cache')->tags('sm')->get('pages')`
+- menus: `app('cache')->tags('sm')->get('menus')`
+- users: `app('cache')->get('sm-users')`
