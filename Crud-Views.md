@@ -50,43 +50,57 @@ Ofcourse you are free to code your app the way you want, but just in-case here a
 # Views
 
 ### Page
-- edit permissions/roles/menu directly 
-- show page full url in index
-- add support to multi items delete
-- add support for column sorting
-- added support for [tinymce](https://www.tinymce.com/)
-- added support for meta_keywords
-- added support for adding a cover
-- added support for adding extra middlewares
-- controller is now fully dynamic, add any namespace you want
+- index
+    + edit permissions/roles/menu directly 
+    + show page full url
+    + show page middlewares
+    + added support to multi items delete
+    + added support for column sorting
+    + added search
+
+- create/edit
+    + added support for meta_keywords
+    + added support for adding a cover
+    + added support for adding extra middlewares
+    + controller is now fully dynamic, add any namespace you want
+    + template is now fully dynamic, add anything ex.`abc.xyz` or `vendor::xyz`
 
 [![](https://user-images.githubusercontent.com/7388088/30623989-3beed734-9dbb-11e7-85d1-e863606cf095.png)](https://user-images.githubusercontent.com/7388088/30623989-3beed734-9dbb-11e7-85d1-e863606cf095.png)
 
 ### Menu
-- show page along with its hierarchy when adding new one
-- show locale code next to pages that is available in one locale but not the other.
-- depend on the item you drag, its color will change to indicate that the list has changed.
-- add support to multi items delete
+- index
+    + added support to multi items delete
+    + added search
+
+- create/edit
+    + show the page along with its nested hierarchy when adding it to menu
+    + depend on the item you drag, its color will change to indicate that the list has changed.
 
 [![](https://user-images.githubusercontent.com/7388088/30623988-3bb2b812-9dbb-11e7-957f-dcc00ae8d058.png)](https://user-images.githubusercontent.com/7388088/30623988-3bb2b812-9dbb-11e7-957f-dcc00ae8d058.png)
 
 ### User
-- edit permissions/roles directly
-- add support for column sorting
-- add support to multi items delete
-- add support for adding an avatar
+- index
+    + edit permissions/roles directly
+    + added support for column sorting
+    + added support to multi items delete
+    + added search
+
+- create/edit
+    + added support for adding an avatar
 
 [![](https://user-images.githubusercontent.com/7388088/30623992-3bf74a5e-9dbb-11e7-8cd2-266167205111.png)](https://user-images.githubusercontent.com/7388088/30623992-3bf74a5e-9dbb-11e7-8cd2-266167205111.png)
 
 ### Roles
 - edit permissions directly 
-- add support for column sorting
-- add support to multi items delete
+- added support for column sorting
+- added support to multi items delete
+- added search
 
 [![](https://user-images.githubusercontent.com/7388088/30623991-3bf6a4be-9dbb-11e7-8859-f90805998769.png)](https://user-images.githubusercontent.com/7388088/30623991-3bf6a4be-9dbb-11e7-8859-f90805998769.png)
 
 ### Permissions
-- add support for column sorting
-- add support to multi items delete
+- added support for column sorting
+- added support to multi items delete
+- added search
 
 [![](https://user-images.githubusercontent.com/7388088/30623990-3bf2ad64-9dbb-11e7-974c-a2f9a5bfef93.png)](https://user-images.githubusercontent.com/7388088/30623990-3bf2ad64-9dbb-11e7-974c-a2f9a5bfef93.png)
