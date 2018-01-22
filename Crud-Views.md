@@ -6,6 +6,8 @@
 
 - all the pages will be available in both **(Page & Menu)** views, switching the locales will update the pages title if found or will fallback to whatever available.
 
+- pages now have soft delete support which will work as expected with menus, except for nesting which will be reseted.
+
 ## User Avatar & Page Cover
 
 atm we don't do any operations to the uploaded file & this is intentionally so you are free to decide how you want to save the image, so if you need to do any extra work on the input plz follow this points
