@@ -51,59 +51,19 @@ Ofcourse you are free to code your app the way you want, but just in-case here a
 
 # Views
 
-### Page
-- index
-    + edit permissions/roles/menu directly 
-    + show page full url
-    + show page middlewares
-    + added support to multi items delete
-    + added support for column sorting
-    + added search
-
-- create/edit
-    + added support for meta_keywords
-    + added support for adding a cover
-    + added support for adding extra middlewares
-    + controller is now fully dynamic, add any namespace you want
-    + template is now fully dynamic, add anything ex.`abc.xyz` or `vendor::xyz`
-    + added support for editing the page controller directly from the browser.
-
-[![](https://user-images.githubusercontent.com/7388088/30623989-3beed734-9dbb-11e7-85d1-e863606cf095.png)](https://user-images.githubusercontent.com/7388088/30623989-3beed734-9dbb-11e7-85d1-e863606cf095.png)
-
-### Menu
-- index
-    + added support to multi items delete
-    + added search
-
-- create/edit
-    + show the page along with its nested hierarchy when adding it to menu
-    + depend on the item you drag, its color will change to indicate that the list has changed.
-
-[![](https://user-images.githubusercontent.com/7388088/30623988-3bb2b812-9dbb-11e7-957f-dcc00ae8d058.png)](https://user-images.githubusercontent.com/7388088/30623988-3bb2b812-9dbb-11e7-957f-dcc00ae8d058.png)
-
 ### User
-- index
-    + edit permissions/roles directly
-    + added support for column sorting
-    + added support to multi items delete
-    + added search
-
-- create/edit
-    + added support for adding an avatar
-
-[![](https://user-images.githubusercontent.com/7388088/30623992-3bf74a5e-9dbb-11e7-8cd2-266167205111.png)](https://user-images.githubusercontent.com/7388088/30623992-3bf74a5e-9dbb-11e7-8cd2-266167205111.png)
+[![](https://user-images.githubusercontent.com/7388088/36959401-70827a2a-204a-11e8-982f-e745f84bc809.jpg)](https://user-images.githubusercontent.com/7388088/36959401-70827a2a-204a-11e8-982f-e745f84bc809.jpg)
 
 ### Roles
-- edit permissions directly 
-- added support for column sorting
-- added support to multi items delete
-- added search
-
-[![](https://user-images.githubusercontent.com/7388088/30623991-3bf6a4be-9dbb-11e7-8859-f90805998769.png)](https://user-images.githubusercontent.com/7388088/30623991-3bf6a4be-9dbb-11e7-8859-f90805998769.png)
+[![](https://user-images.githubusercontent.com/7388088/36959399-705142ca-204a-11e8-86d7-f9bd2dd3fe28.jpg)](https://user-images.githubusercontent.com/7388088/36959399-705142ca-204a-11e8-86d7-f9bd2dd3fe28.jpg)
 
 ### Permissions
-- added support for column sorting
-- added support to multi items delete
-- added search
+[![](https://user-images.githubusercontent.com/7388088/36959398-701f13e0-204a-11e8-9d7c-e4a2614b252f.jpg)](https://user-images.githubusercontent.com/7388088/36959398-701f13e0-204a-11e8-9d7c-e4a2614b252f.jpg)
 
-[![](https://user-images.githubusercontent.com/7388088/30623990-3bf2ad64-9dbb-11e7-974c-a2f9a5bfef93.png)](https://user-images.githubusercontent.com/7388088/30623990-3bf2ad64-9dbb-11e7-974c-a2f9a5bfef93.png)
+### Page
+- have support for soft-delete
+
+[![](https://user-images.githubusercontent.com/7388088/36959397-6feeed64-204a-11e8-8ab0-00f3cb29a160.jpg)](https://user-images.githubusercontent.com/7388088/36959397-6feeed64-204a-11e8-8ab0-00f3cb29a160.jpg)
+
+### Menu
+[![](https://user-images.githubusercontent.com/7388088/36959396-6fbe4664-204a-11e8-8ce7-3d6f10209012.jpg)](https://user-images.githubusercontent.com/7388088/36959396-6fbe4664-204a-11e8-8ce7-3d6f10209012.jpg)
