@@ -61,7 +61,8 @@ Ofcourse you are free to code your app the way you want, but just in-case here a
 [![](https://user-images.githubusercontent.com/7388088/36959398-701f13e0-204a-11e8-9d7c-e4a2614b252f.jpg)](https://user-images.githubusercontent.com/7388088/36959398-701f13e0-204a-11e8-9d7c-e4a2614b252f.jpg)
 
 ### Page
-- have support for soft-delete
+- support soft-deleteing
+- support editing page controller directly from view
 
 [![](https://user-images.githubusercontent.com/7388088/36959397-6feeed64-204a-11e8-8ab0-00f3cb29a160.jpg)](https://user-images.githubusercontent.com/7388088/36959397-6feeed64-204a-11e8-8ab0-00f3cb29a160.jpg)
 
