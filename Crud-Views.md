@@ -15,8 +15,7 @@ atm we don't do any operations to the uploaded file & this is intentionally so y
  + go to `config/simpleMenu.php` and change the `controllers` controller to the newly created
     ```php
     'controllers'=> [
-        // add namespace after `App\Http\Controllers\`
-        'pages' => 'ExampleController',
+        'pages' => '\App\Http\Controllers\ExampleController',
     ]
     ```
  + make `ExampleController` extends the original.
