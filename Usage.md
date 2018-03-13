@@ -70,9 +70,9 @@ use `extract(SimpleMenu::getRouteData('the-route-name'));`
 >    | contactUs   | kebab_case('contactUs') | contact-us          |
 >
 > - also to make sure you get a clean route middleware, combine/merge the <u>middlewares, roles, permissions</u> through
-> ```php
-> array_filter(array_flatten([$middlewares, $roles, $permissions]));
-> ```
+>   ```php
+>   array_filter(array_flatten([$middlewares, $roles, $permissions]));
+>   ```
 <br>
 
 ## MiddleWares
