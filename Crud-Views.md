@@ -66,4 +66,6 @@ Ofcourse you are free to code your app the way you want, but just in-case here a
 [![](https://user-images.githubusercontent.com/7388088/36959397-6feeed64-204a-11e8-8ab0-00f3cb29a160.jpg)](https://user-images.githubusercontent.com/7388088/36959397-6feeed64-204a-11e8-8ab0-00f3cb29a160.jpg)
 
 ### Menu
+- support editing menu page directly
+
 [![](https://user-images.githubusercontent.com/7388088/36959396-6fbe4664-204a-11e8-8ce7-3d6f10209012.jpg)](https://user-images.githubusercontent.com/7388088/36959396-6fbe4664-204a-11e8-8ce7-3d6f10209012.jpg)
