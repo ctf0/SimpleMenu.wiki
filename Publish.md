@@ -28,10 +28,3 @@
 
 - ***[Crud](https://github.com/ctf0/SimpleMenu/wiki/Crud-Views)***
     + for styling we use ***bulma***
-    
-        > <u>Or Use another Framework</u>
-        >
-        > - duplicate `views/vendor/SimpleMenu/admin/bulma` and rename it to the framework you want ex.`bootstrap`
-        > - duplicate `resources/assets/vendor/SimpleMenu/js/bulma` and rename it to the framework you want ex.`bootstrap`
-        > - set `MIX_SM_FRAMEWORK` to the framework name ex.`MIX_SM_FRAMEWORK=bootstrap`
-        > - start editing the new files.
