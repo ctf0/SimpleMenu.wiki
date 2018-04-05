@@ -1,6 +1,6 @@
 # Notes
 
-- to provide as much flexibility as possible, edit `views/vendor/SimpleMenu/admin/(framework)/shared` and combine/merge it with your main layout view.
+- to provide as much flexibility as possible, edit `views/vendor/SimpleMenu/admin/shared` and combine/merge it with your main layout view.
 
 - for `users/roles/permissions` the delete button is "disabled" because removing any will lock the current user out, however you can change that easily under the index view of each one.
 
