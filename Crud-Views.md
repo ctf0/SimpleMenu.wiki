@@ -38,7 +38,7 @@ atm we don't do any operations to the uploaded file & this is intentionally so y
 
 ## Good Practice
 
-Ofcourse you are free to code your app the way you want, but just in-case here are the naming convention the package use.
+Ofcourse you are free to code your app the way you want, but just in-case here is some guidance to make things easier to remember.
 
 | column name |                format                |   output   |
 |-------------|--------------------------------------|------------|
