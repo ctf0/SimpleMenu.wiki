@@ -62,6 +62,7 @@ Ofcourse you are free to code your app the way you want, but just in-case here i
 ### Page
 - support soft-deleteing
 - support editing page controller directly from view
+- support adding icon
 
 [![](https://user-images.githubusercontent.com/7388088/36959397-6feeed64-204a-11e8-8ab0-00f3cb29a160.jpg)](https://user-images.githubusercontent.com/7388088/36959397-6feeed64-204a-11e8-8ab0-00f3cb29a160.jpg)
 
