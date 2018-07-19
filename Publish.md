@@ -31,4 +31,4 @@
 
 - **Pagination**
     + for styling we use ***bulma***
-    + [usage](https://github.com/ctf0/SimpleMenu/wiki/Crud-Views/_edit#pagination)
+    + [usage](https://github.com/ctf0/SimpleMenu/wiki/Crud-Views#pagination)
