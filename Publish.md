@@ -28,3 +28,7 @@
 
 - ***[Crud](https://github.com/ctf0/SimpleMenu/wiki/Crud-Views)***
     + for styling we use ***bulma***
+
+- **Pagination**
+    + for styling we use ***bulma***
+    + [usage](https://github.com/ctf0/SimpleMenu/wiki/Crud-Views/_edit#pagination)
