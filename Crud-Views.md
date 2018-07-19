@@ -22,6 +22,7 @@ currently we list all the model data as they are "without any pagination" but as
     ]
     ```
   + make `PagesController` extends the original & add a new method `index()` with
+    + not all the controllers `index()` are the same, so make sure to check the original first
     ```php
     use ctf0\SimpleMenu\Controllers\Admin\PagesController as SMPagesController;
 
