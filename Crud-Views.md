@@ -1,25 +1,60 @@
-# Notes
+> # Notes
+>
+> - to provide as much flexibility as possible, edit `views/vendor/SimpleMenu/admin/shared` and combine/merge it with your main layout view.
+>
+> - for `users/roles/permissions` the delete button is "disabled" because removing any will lock the current user out, however you can change that easily under the index view of each one.
+>
+> - all the pages will be available in both **(Page & Menu)** views, switching the locales will update the pages title if found or will fallback to whatever available.
+>
+> - pages now have soft delete support which will work as expected with menus, except for nesting which will be reseted.
 
-- to provide as much flexibility as possible, edit `views/vendor/SimpleMenu/admin/shared` and combine/merge it with your main layout view.
+<br>
 
-- for `users/roles/permissions` the delete button is "disabled" because removing any will lock the current user out, however you can change that easily under the index view of each one.
+## Pagination
 
-- all the pages will be available in both **(Page & Menu)** views, switching the locales will update the pages title if found or will fallback to whatever available.
+currently we list all the model data as they are "without any pagination" but as the data start to grow this wont be ideal, so to solve that we just need to change the index method of the controller
 
-- pages now have soft delete support which will work as expected with menus, except for nesting which will be reseted.
+  + create new controller ex.`php artisan make:controller PagesController`
+  + go to `config/simpleMenu.php` and change the item controller to the newly created ex.
+    ```php
+    'controllers'=> [
+        'pages' => '\App\Http\Controllers\PagesController',
+    ]
+    ```
+  + make `PagesController` extends the original & add a new method `index()` with
+    ```php
+    use ctf0\SimpleMenu\Controllers\Admin\PagesController as SMPagesController;
+
+    class PagesController extends SMRolesController
+    {
+        public function index()
+        {
+            $pages = $this->paginate($this->cache->tags('sm')->get('pages'));
+
+            return view("{$this->adminPath}.pages.index", compact('pages'));
+        }
+    }
+    ```
+
+  + add to index view
+    ```blade
+    {{ $pages->links('vendor.pagination.bulma') }}
+    ```
+
+<br>
 
 ## User Avatar & Page Cover
 
 atm we don't do any operations to the uploaded file & this is intentionally so you are free to decide how you want to save the image, so if you need to do any extra work on the input plz follow this points
+
  + create new controller ex.`php artisan make:controller ExampleController`
- + go to `config/simpleMenu.php` and change the `controllers` controller to the newly created
+ + go to `config/simpleMenu.php` and change the item controller to the newly created
     ```php
     'controllers'=> [
-        'pages' => 'ExampleController',
+        'pages' => '\App\Http\Controllers\ExampleController',
     ]
     ```
- + make `ExampleController` extends the original.
- + add a new method `getImage()` and add any operation logic you want to do on the image in here, ex
+ + make `ExampleController` extends the original & add a new method `getImage()` with any logic you want to do on the image in here, ex.
     ```php
     use ctf0\SimpleMenu\Controllers\Admin\PagesController;
     
@@ -35,6 +70,8 @@ atm we don't do any operations to the uploaded file & this is intentionally so y
         }
     }
     ```
+
+<br>
 
 ## Good Practice
 
